@@ -1,4 +1,4 @@
-### Report_BI
+### Сводный отчет 
 
 [Открыть интерактивный отчет Power BI](https://app.powerbi.com/view?r=eyJrIjoiZmU4MWRhYWEtOWQ2My00MGI3LWJhZjgtMTQwMTZhYmJiOGJkIiwidCI6ImFmZDZiMTk4LTMxZjEtNDM1OC1iYjA0LWIxODE5NWViOWQwMiIsImMiOjEwfQ%3D%3D)
 
